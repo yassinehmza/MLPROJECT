@@ -1,0 +1,149 @@
+league_id,league_name,season,rank,team_id,team_name,points,goals_diff,form,status,description,played,wins,draws,losses,goals_for,goals_against,goal_difference_check
+2,UEFA Champions League,2024,1,40,Liverpool,21,12,LWWWW,same,Promotion - Champions League (Play Offs: 1/8-finals),8,7,0,1,17,5,12
+2,UEFA Champions League,2024,2,529,Barcelona,19,15,DWWWW,same,Promotion - Champions League (Play Offs: 1/8-finals),8,6,1,1,28,13,15
+2,UEFA Champions League,2024,3,42,Arsenal,19,13,WWWWL,same,Promotion - Champions League (Play Offs: 1/8-finals),8,6,1,1,16,3,13
+2,UEFA Champions League,2024,4,505,Inter,19,10,WWLWW,same,Promotion - Champions League (Play Offs: 1/8-finals),8,6,1,1,11,1,10
+2,UEFA Champions League,2024,5,530,Atletico Madrid,18,8,WWWWW,same,Promotion - Champions League (Play Offs: 1/8-finals),8,6,0,2,20,12,8
+2,UEFA Champions League,2024,6,168,Bayer Leverkusen,16,8,WLWWL,same,Promotion - Champions League (Play Offs: 1/8-finals),8,5,1,2,15,7,8
+2,UEFA Champions League,2024,7,79,Lille,16,7,WLWWD,same,Promotion - Champions League (Play Offs: 1/8-finals),8,5,1,2,17,10,7
+2,UEFA Champions League,2024,8,66,Aston Villa,16,7,WLWDL,same,Promotion - Champions League (Play Offs: 1/8-finals),8,5,1,2,13,6,7
+2,UEFA Champions League,2024,9,499,Atalanta,15,14,DWLWW,same,Promotion - Champions League (Play Offs: 1/16-finals),8,4,3,1,20,6,14
+2,UEFA Champions League,2024,10,165,Borussia Dortmund,15,10,WLLWW,same,Promotion - Champions League (Play Offs: 1/16-finals),8,5,0,3,22,12,10
+2,UEFA Champions League,2024,11,541,Real Madrid,15,8,WWWLL,same,Promotion - Champions League (Play Offs: 1/16-finals),8,5,0,3,20,12,8
+2,UEFA Champions League,2024,12,157,Bayern München,15,8,WLWWW,same,Promotion - Champions League (Play Offs: 1/16-finals),8,5,0,3,20,12,8
+2,UEFA Champions League,2024,13,489,AC Milan,15,3,LWWWW,same,Promotion - Champions League (Play Offs: 1/16-finals),8,5,0,3,14,11,3
+2,UEFA Champions League,2024,14,197,PSV Eindhoven,14,4,WWLWW,same,Promotion - Champions League (Play Offs: 1/16-finals),8,4,2,2,16,12,4
+2,UEFA Champions League,2024,15,85,Paris Saint Germain,13,5,WWWLL,same,Promotion - Champions League (Play Offs: 1/16-finals),8,4,1,3,14,9,5
+2,UEFA Champions League,2024,16,211,Benfica,13,4,WLDWL,same,Promotion - Champions League (Play Offs: 1/16-finals),8,4,1,3,16,12,4
+2,UEFA Champions League,2024,17,91,Monaco,13,0,LWLLW,same,Promotion - Champions League (Play Offs: 1/16-finals),8,4,1,3,13,13,0
+2,UEFA Champions League,2024,18,106,Stade Brestois 29,13,-1,LLWLW,same,Promotion - Champions League (Play Offs: 1/16-finals),8,4,1,3,10,11,-1
+2,UEFA Champions League,2024,19,209,Feyenoord,13,-3,LWWDL,same,Promotion - Champions League (Play Offs: 1/16-finals),8,4,1,3,18,21,-3
+2,UEFA Champions League,2024,20,496,Juventus,12,2,LDWDD,same,Promotion - Champions League (Play Offs: 1/16-finals),8,3,3,2,9,7,2
+2,UEFA Champions League,2024,21,247,Celtic,12,-1,LWDDW,same,Promotion - Champions League (Play Offs: 1/16-finals),8,3,3,2,13,14,-1
+2,UEFA Champions League,2024,22,50,Manchester City,11,4,WLLDL,same,Promotion - Champions League (Play Offs: 1/16-finals),8,3,2,3,18,14,4
+2,UEFA Champions League,2024,23,228,Sporting CP,11,1,DLLLW,same,Promotion - Champions League (Play Offs: 1/16-finals),8,3,2,3,13,12,1
+2,UEFA Champions League,2024,24,569,Club Brugge KV,11,-4,LDWDW,same,Promotion - Champions League (Play Offs: 1/16-finals),8,3,2,3,7,11,-4
+2,UEFA Champions League,2024,25,620,Dinamo Zagreb,11,-7,WLDLW,same,Unknown,8,3,2,3,12,19,-7
+2,UEFA Champions League,2024,26,172,VfB Stuttgart,10,-4,LWWLL,same,Unknown,8,3,1,4,13,17,-4
+2,UEFA Champions League,2024,27,550,Shakhtar Donetsk,7,-8,LWLLW,same,Unknown,8,2,1,5,8,16,-8
+2,UEFA Champions League,2024,28,500,Bologna,6,-5,DWDLL,same,Unknown,8,1,3,4,4,9,-5
+2,UEFA Champions League,2024,29,598,FK Crvena Zvezda,6,-9,WLLWL,same,Unknown,8,2,0,6,13,22,-9
+2,UEFA Champions League,2024,30,637,Sturm Graz,6,-9,WLLWL,same,Unknown,8,2,0,6,5,14,-9
+2,UEFA Champions League,2024,31,628,Sparta Praha,4,-14,LLLLL,same,Unknown,8,1,1,6,7,21,-14
+2,UEFA Champions League,2024,32,173,RB Leipzig,3,-7,LWLLL,same,Unknown,8,1,0,7,8,15,-7
+2,UEFA Champions League,2024,33,547,Girona,3,-8,LLLLL,same,Unknown,8,1,0,7,5,13,-8
+2,UEFA Champions League,2024,34,571,Red Bull Salzburg,3,-22,LLLLW,same,Unknown,8,1,0,7,5,27,-22
+2,UEFA Champions League,2024,35,656,Slovan Bratislava,0,-20,LLLLL,same,Unknown,8,0,0,8,7,27,-20
+2,UEFA Champions League,2024,36,565,BSC Young Boys,0,-21,LLLLL,same,Unknown,8,0,0,8,3,24,-21
+39,Premier League,2024,1,40,Liverpool,84,45,DLDLW,same,Champions League,38,25,9,4,86,41,45
+39,Premier League,2024,2,42,Arsenal,74,35,WWDLD,same,Champions League,38,20,14,4,69,34,35
+39,Premier League,2024,3,50,Manchester City,71,28,WWDWW,same,Champions League,38,21,8,9,72,44,28
+39,Premier League,2024,4,49,Chelsea,69,21,WWLWW,same,Champions League,38,20,9,9,64,43,21
+39,Premier League,2024,5,34,Newcastle,66,21,LLWDW,same,Champions League,38,20,6,12,68,47,21
+39,Premier League,2024,6,66,Aston Villa,66,7,LWWWL,same,UEFA Europa League,38,19,9,10,58,51,7
+39,Premier League,2024,7,65,Nottingham Forest,65,12,LWDDL,same,Conference League Qualification,38,19,8,11,58,46,12
+39,Premier League,2024,8,51,Brighton,61,7,WWWDW,same,Unknown,38,16,13,9,66,59,7
+39,Premier League,2024,9,35,Bournemouth,56,12,WLLWD,same,Unknown,38,15,11,12,58,46,12
+39,Premier League,2024,10,55,Brentford,56,9,DLWWW,same,Unknown,38,16,8,14,66,57,9
+39,Premier League,2024,11,36,Fulham,54,0,LWLLW,same,Unknown,38,15,9,14,54,54,0
+39,Premier League,2024,12,52,Crystal Palace,53,0,DWWDD,same,UEFA Europa League,38,13,14,11,51,51,0
+39,Premier League,2024,13,45,Everton,48,-2,WWWDL,same,Unknown,38,11,15,12,42,44,-2
+39,Premier League,2024,14,48,West Ham,43,-16,WLWDL,same,Unknown,38,11,10,17,46,62,-16
+39,Premier League,2024,15,33,Manchester United,42,-10,WLLLD,same,Unknown,38,11,9,18,44,54,-10
+39,Premier League,2024,16,39,Wolves,42,-15,DLLLW,same,Unknown,38,12,6,20,54,69,-15
+39,Premier League,2024,17,47,Tottenham,38,-1,LLLDL,same,Champions League,38,11,5,22,64,65,-1
+39,Premier League,2024,18,46,Leicester,25,-47,LWDWL,same,Relegation,38,6,7,25,33,80,-47
+39,Premier League,2024,19,57,Ipswich,22,-46,LLLDL,same,Relegation,38,4,10,24,36,82,-46
+39,Premier League,2024,20,41,Southampton,12,-60,LLDLL,same,Relegation,38,2,6,30,26,86,-60
+61,Ligue 1,2024,1,85,Paris Saint Germain,84,57,WWLLD,same,Champions League,34,26,6,2,92,35,57
+61,Ligue 1,2024,2,81,Marseille,65,27,WWDWW,same,Champions League,34,20,5,9,74,47,27
+61,Ligue 1,2024,3,91,Monaco,61,22,LWWDD,same,Champions League,34,18,7,9,63,41,22
+61,Ligue 1,2024,4,84,Nice,60,25,WLWWW,same,Champions League Qualification,34,17,9,8,66,41,25
+61,Ligue 1,2024,5,79,Lille,60,16,WLDWW,same,UEFA Europa League,34,17,9,8,52,36,16
+61,Ligue 1,2024,6,80,Lyon,57,19,WLLWL,same,UEFA Europa League,34,17,6,11,65,46,19
+61,Ligue 1,2024,7,95,Strasbourg,57,12,LLWWD,same,Conference League Qualification,34,16,9,9,56,44,12
+61,Ligue 1,2024,8,116,Lens,52,3,WDWLW,same,Unknown,34,15,7,12,42,39,3
+61,Ligue 1,2024,9,106,Stade Brestois 29,50,-7,LWWLL,same,Unknown,34,15,5,14,52,59,-7
+61,Ligue 1,2024,10,96,Toulouse,42,1,WDWDL,same,Unknown,34,11,9,14,44,43,1
+61,Ligue 1,2024,11,108,Auxerre,42,-3,LDLWL,same,Unknown,34,11,9,14,48,51,-3
+61,Ligue 1,2024,12,94,Rennes,41,1,LWLLW,same,Unknown,34,13,2,19,51,50,1
+61,Ligue 1,2024,13,83,Nantes,36,-13,WDLDD,same,Unknown,34,8,12,14,39,52,-13
+61,Ligue 1,2024,14,77,Angers,36,-21,LWWLL,same,Unknown,34,10,6,18,32,53,-21
+61,Ligue 1,2024,15,111,Le Havre,34,-31,WLWDL,same,Unknown,34,10,4,20,40,71,-31
+61,Ligue 1,2024,16,93,Reims,33,-14,LDLLL,same,Relegation Playoffs,34,8,9,17,33,47,-14
+61,Ligue 1,2024,17,1063,Saint Etienne,30,-38,LWLLW,same,Relegation,34,8,6,20,39,77,-38
+61,Ligue 1,2024,18,82,Montpellier,16,-56,LLLDL,same,Relegation,34,4,4,26,23,79,-56
+78,Bundesliga,2024,1,157,Bayern München,82,67,WWDWW,same,Promotion - Champions League (League phase: ),34,25,7,2,99,32,67
+78,Bundesliga,2024,2,168,Bayer Leverkusen,69,29,DLDWD,same,Promotion - Champions League (League phase: ),34,19,12,3,72,43,29
+78,Bundesliga,2024,3,169,Eintracht Frankfurt,60,22,WDDWD,same,Promotion - Champions League (League phase: ),34,17,9,8,68,46,22
+78,Bundesliga,2024,4,165,Borussia Dortmund,57,20,WWWWW,same,Promotion - Champions League (League phase: ),34,17,6,11,71,51,20
+78,Bundesliga,2024,5,160,SC Freiburg,55,-4,LWDWW,same,Promotion - Europa League (League phase: ),34,16,7,11,49,53,-4
+78,Bundesliga,2024,6,164,FSV Mainz 05,52,12,DWDLD,same,Promotion - Conference League (Qualification: ),34,14,10,10,55,43,12
+78,Bundesliga,2024,7,173,RB Leipzig,51,5,LDDLD,same,Unknown,34,13,12,9,53,48,5
+78,Bundesliga,2024,8,162,Werder Bremen,51,-3,WDDDW,same,Unknown,34,14,9,11,54,57,-3
+78,Bundesliga,2024,9,172,VfB Stuttgart,50,11,WWWLD,same,Promotion - Europa League (League phase: ),34,14,8,12,64,53,11
+78,Bundesliga,2024,10,163,Borussia Mönchengladbach,45,-2,LLDLL,same,Unknown,34,13,6,15,55,57,-2
+78,Bundesliga,2024,11,161,VfL Wolfsburg,43,2,WDLLD,same,Unknown,34,11,10,13,56,54,2
+78,Bundesliga,2024,12,170,FC Augsburg,43,-16,LLLLD,same,Unknown,34,11,10,13,35,51,-16
+78,Bundesliga,2024,13,182,Union Berlin,40,-16,WLDDD,same,Unknown,34,10,10,14,35,51,-16
+78,Bundesliga,2024,14,186,FC St. Pauli,32,-13,LDLDD,same,Unknown,34,8,8,18,28,41,-13
+78,Bundesliga,2024,15,167,1899 Hoffenheim,32,-22,LDDLL,same,Unknown,34,7,11,16,46,68,-22
+78,Bundesliga,2024,16,180,1. FC Heidenheim,29,-27,LWDWL,same,Bundesliga (Relegation),34,8,5,21,37,64,-27
+78,Bundesliga,2024,17,191,Holstein Kiel,25,-31,LLWWD,same,Relegation - 2. Bundesliga,34,6,7,21,49,80,-31
+78,Bundesliga,2024,18,176,VfL Bochum,25,-34,WLDDL,same,Relegation - 2. Bundesliga,34,6,7,21,33,67,-34
+135,Serie A,2024,1,492,Napoli,82,32,WDDWW,same,Promotion - Champions League (League phase: ),38,24,10,4,59,27,32
+135,Serie A,2024,2,505,Inter,81,44,WDWWL,same,Promotion - Champions League (League phase: ),38,24,9,5,79,35,44
+135,Serie A,2024,3,499,Atalanta,74,41,LWWWD,same,Promotion - Champions League (League phase: ),38,22,8,8,78,37,41
+135,Serie A,2024,4,496,Juventus,70,23,WWDDW,same,Promotion - Champions League (League phase: ),38,18,16,4,58,35,23
+135,Serie A,2024,5,497,AS Roma,69,21,WWLWW,same,Promotion - Europa League (League phase: ),38,20,9,9,56,35,21
+135,Serie A,2024,6,502,Fiorentina,65,19,WWLLW,same,Promotion - Conference League (Qualification: ),38,19,8,11,60,41,19
+135,Serie A,2024,7,487,Lazio,65,12,LDDWD,same,Unknown,38,18,11,9,61,49,12
+135,Serie A,2024,8,489,AC Milan,63,18,WLWWW,same,Unknown,38,18,9,11,61,43,18
+135,Serie A,2024,9,500,Bologna,62,10,LLLDD,same,Promotion - Europa League (League phase: ),38,16,14,8,57,47,10
+135,Serie A,2024,10,895,Como,49,-3,LDWWW,same,Unknown,38,13,10,15,49,52,-3
+135,Serie A,2024,11,503,Torino,44,-6,LLLDL,same,Unknown,38,10,14,14,39,45,-6
+135,Serie A,2024,12,494,Udinese,44,-15,LLLWD,same,Unknown,38,12,8,18,41,56,-15
+135,Serie A,2024,13,495,Genoa,43,-12,WLDLL,same,Unknown,38,10,13,15,37,49,-12
+135,Serie A,2024,14,504,Verona,37,-32,WDDLL,same,Unknown,38,10,7,21,34,66,-32
+135,Serie A,2024,15,490,Cagliari,36,-16,LWLLW,same,Unknown,38,9,9,20,40,56,-16
+135,Serie A,2024,16,523,Parma,36,-14,WDLLD,same,Unknown,38,7,15,16,44,58,-14
+135,Serie A,2024,17,867,Lecce,34,-31,WWDLD,same,Unknown,38,8,10,20,27,58,-31
+135,Serie A,2024,18,511,Empoli,31,-26,LWWLL,same,Relegation - Serie B,38,6,13,19,33,59,-26
+135,Serie A,2024,19,517,Venezia,29,-24,LLWDL,same,Relegation - Serie B,38,5,14,19,32,56,-24
+135,Serie A,2024,20,1579,Monza,18,-41,LLWLL,same,Relegation - Serie B,38,3,9,26,28,69,-41
+140,La Liga,2024,1,529,Barcelona,88,63,WLWWW,same,Champions League,38,28,4,6,102,39,63
+140,La Liga,2024,2,541,Real Madrid,84,40,WWWLW,same,Champions League,38,26,6,6,78,38,40
+140,La Liga,2024,3,530,Atletico Madrid,76,38,WWLWD,same,Champions League,38,22,10,6,68,30,38
+140,La Liga,2024,4,531,Athletic Club,70,25,LWWWD,same,Champions League,38,19,13,6,54,29,25
+140,La Liga,2024,5,533,Villarreal,70,20,WWWWW,same,Champions League,38,20,10,8,71,51,20
+140,La Liga,2024,6,543,Real Betis,60,7,DLDDW,same,UEFA Europa League,38,16,12,10,57,50,7
+140,La Liga,2024,7,538,Celta Vigo,55,2,WLWWL,same,UEFA Europa League,38,16,7,15,59,57,2
+140,La Liga,2024,8,728,Rayo Vallecano,52,-4,DWDWW,same,Conference League Qualification,38,13,13,12,41,45,-4
+140,La Liga,2024,9,727,Osasuna,52,-4,DWWDL,same,Unknown,38,12,16,10,48,52,-4
+140,La Liga,2024,10,798,Mallorca,48,-9,DLLWL,same,Unknown,38,13,9,16,35,44,-9
+140,La Liga,2024,11,548,Real Sociedad,46,-11,LWLLD,same,Unknown,38,13,7,18,35,46,-11
+140,La Liga,2024,12,532,Valencia,46,-10,DLLWW,same,Unknown,38,11,13,14,44,54,-10
+140,La Liga,2024,13,546,Getafe,42,-5,LWLLL,same,Unknown,38,11,9,18,34,39,-5
+140,La Liga,2024,14,540,Espanyol,42,-11,WLLLL,same,Unknown,38,11,9,18,40,51,-11
+140,La Liga,2024,15,542,Alaves,42,-10,DWWLD,same,Unknown,38,10,12,16,38,48,-10
+140,La Liga,2024,16,547,Girona,41,-16,LLWLW,same,Unknown,38,11,8,19,44,60,-16
+140,La Liga,2024,17,536,Sevilla,41,-13,LLWLD,same,Unknown,38,10,11,17,42,55,-13
+140,La Liga,2024,18,537,Leganes,40,-17,WWLWD,same,Relegation,38,9,13,16,39,56,-17
+140,La Liga,2024,19,534,Las Palmas,32,-21,LLLLL,same,Relegation,38,8,8,22,40,61,-21
+140,La Liga,2024,20,720,Valladolid,16,-64,LLLLL,same,Relegation,38,4,4,30,26,90,-64
+200,Botola Pro,2024,1,962,Renaissance Berkane,70,35,WWWDL,same,CAF Champions League,30,21,7,2,49,14,35
+200,Botola Pro,2024,2,969,FAR Rabat,57,24,WWLWW,same,CAF Champions League,30,16,9,5,48,24,24
+200,Botola Pro,2024,3,968,Wydad AC,54,18,WWWDD,same,CAF Confederation Cup,30,14,12,4,45,27,18
+200,Botola Pro,2024,4,977,FUS Rabat,53,27,WWWDL,same,Unknown,30,15,8,7,53,26,27
+200,Botola Pro,2024,5,976,Raja Casablanca,48,13,WWDWD,up,Unknown,30,12,12,6,38,25,13
+200,Botola Pro,2024,6,3449,CR Khemis Zemamra,47,5,LWLDW,down,Unknown,30,14,5,11,34,29,5
+200,Botola Pro,2024,7,975,Olympique Safi,46,4,WDWDL,up,Unknown,30,12,10,8,37,33,4
+200,Botola Pro,2024,8,3453,Maghreb Fès,46,5,LDWDW,down,Unknown,30,12,10,8,34,29,5
+200,Botola Pro,2024,9,964,Difaa EL Jadida,42,-6,WLLDW,same,Unknown,30,11,9,10,36,42,-6
+200,Botola Pro,2024,10,974,Ittihad Tanger,37,-2,LWWLL,same,Unknown,30,9,10,11,35,37,-2
+200,Botola Pro,2024,11,22218,CODM Meknès,36,-17,LLLWW,same,Unknown,30,9,9,12,27,44,-17
+200,Botola Pro,2024,12,14806,UTS Rabat,35,-5,LLDWL,same,Unknown,30,8,11,11,29,34,-5
+200,Botola Pro,2024,13,973,Hassania Agadir,29,-7,LLLLW,same,Relegation Play-off,30,8,5,17,31,38,-7
+200,Botola Pro,2024,14,3456,Riadi Salmi,25,-21,WLLLL,up,Relegation Play-off,30,6,7,17,21,42,-21
+200,Botola Pro,2024,15,965,Moghreb Tetouan,23,-15,LLWDW,down,Relegation,30,5,8,17,25,40,-15
+200,Botola Pro,2024,16,6387,Chabab Mohammédia,4,-58,LLLLL,same,Relegation,30,0,4,26,13,71,-58
